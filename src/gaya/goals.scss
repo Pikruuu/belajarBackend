@@ -1,0 +1,71 @@
+@import 'utils';
+
+.content-Goals {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 4rem 6rem;
+  height: 100vh;
+  background-color: white;
+
+  h1 {
+    font-size: 3.2rem;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+}
+
+.kolom-Content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6rem;            
+  font-family: 'Poppins', sans-serif;
+  max-width: 90rem;      
+  width: 100%;
+}
+
+.image-Goals {
+  height: 30rem;
+}
+
+.kolom-kolom-goals {
+  width: 28rem;          
+
+  .teks-kolom-goals {
+    width: 100%;
+    font-size: 1rem;
+    text-align: justify;
+    margin-bottom: rem;
+  }
+
+  .duakolom {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+
+    div {
+      display: flex;
+      border: 1px solid black;
+      background-color: white;
+      padding: 0.7rem;
+      align-items: center;
+
+      img {
+        width: 2.2rem;
+        height: 2.2rem;
+        margin-right: 1rem;
+      }
+
+      p {
+        font-size: 1rem;
+        text-align: justify;
+        padding: 0.3rem 0;
+      }
+    }
+  }
+}

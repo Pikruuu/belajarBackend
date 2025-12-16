@@ -1,0 +1,145 @@
+@import 'utils';
+
+/* ===============================
+   BASE LAYOUT
+================================ */
+
+.content-Feature {
+  background-color: #edece8;
+  padding: 5rem 1rem;
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.OurFeature {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 4rem;
+  color: #000;
+}
+
+/* ===============================
+   INNER WRAPPER (KUNCI RESPONSIF)
+================================ */
+
+.feature-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+/* ===============================
+   IMAGE
+================================ */
+
+.image-Feature {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  border-radius: 1.25rem;
+  object-fit: cover;
+}
+
+/* ===============================
+   DESCRIPTION
+================================ */
+
+.deskripsi-Feature {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  background-color: #a3aab1;
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  transition: 0.2s ease;
+}
+
+.feature-item img {
+  width: 64px;
+  height: 64px;
+}
+
+.feature-item p {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* hover */
+.feature-item:hover {
+  background-color: #959ca3;
+  transform: translateY(-3px);
+}
+
+/* ===============================
+   TABLET ≤ 1024px
+================================ */
+
+@media (max-width: 1024px) {
+  .feature-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image-Feature {
+    max-width: 320px;
+  }
+
+  .deskripsi-Feature {
+    align-items: center;
+  }
+
+  .feature-item {
+    width: 100%;
+    max-width: 600px;
+  }
+}
+
+/* ===============================
+   MOBILE ≤ 480px
+================================ */
+
+@media (max-width: 480px) {
+  .OurFeature {
+    font-size: 2.2rem;
+  }
+
+  .feature-item {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .feature-item img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .feature-item p {
+    font-size: 1rem;
+  }
+}
+
+/* ===============================
+   ZOOM OUT / ULTRAWIDE FIX
+================================ */
+
+@media (min-aspect-ratio: 3/1) {
+  .feature-inner {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+}

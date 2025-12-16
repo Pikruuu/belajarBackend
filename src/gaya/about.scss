@@ -1,0 +1,120 @@
+@import 'utils';
+
+/* ===============================
+   BASE
+================================ */
+
+.content-About {
+  width: 100%;
+  min-height: 100vh;
+  padding: 6rem 1rem;
+  font-family: 'Poppins', sans-serif;
+
+  background-image: url("../gaya/aset/backgroundAbout.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===============================
+   INNER (SAMA KAYAK HOME)
+================================ */
+
+.about-inner {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.text-col {
+  flex: 1;
+  padding-left: 5rem;
+}
+
+.AboutUs {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.deskripsi-About {
+  max-width: 520px;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #fff;
+  text-align: justify;
+}
+
+/* ===============================
+   IMAGE
+================================ */
+
+.image-About {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+}
+
+/* ===============================
+   TABLET ≤ 1024px
+================================ */
+
+@media (max-width: 1024px) {
+  .about-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-col {
+    padding-left: 0;
+  }
+
+  .AboutUs {
+    font-size: 3rem;
+  }
+
+  .deskripsi-About {
+    margin: 0 auto;
+  }
+}
+
+/* ===============================
+   MOBILE ≤ 480px
+================================ */
+
+@media (max-width: 480px) {
+  .AboutUs {
+    font-size: 2.2rem;
+  }
+
+  .deskripsi-About {
+    font-size: 0.95rem;
+  }
+}
+
+/* ===============================
+   ZOOM OUT / ULTRAWIDE FIX
+================================ */
+
+@media (min-aspect-ratio: 3/1) {
+  .about-inner {
+    flex-direction: column !important;
+    text-align: center !important;
+  }
+
+  .text-col {
+    padding-left: 0 !important;
+  }
+}

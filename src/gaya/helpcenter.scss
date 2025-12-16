@@ -1,0 +1,104 @@
+@import 'utils';
+
+.content-HC {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    background-image: url("../gaya/aset/bg-HelpCenter.png");
+    padding: 15.625rem 9.375rem;
+    height: 100vh;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12.5rem;
+}
+
+.helo-HC {
+    text-align: center;
+    color: white;
+    font-size: 2.625rem;
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 0.125rem 0.125rem 0.3125rem black;
+    margin-bottom: -9.375rem;
+}
+
+.input-HC {
+    background-color: white;
+    opacity: 0.9;
+    height: 2.5rem;
+    width: 21.125rem;
+    align-self: center;
+    border-radius: 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 0.625rem;
+
+    .kolom-HC {
+        flex: 1;
+        height: 100%;
+        border: none;
+        border-radius: 1.25rem;
+        padding-left: 0.9375rem;
+        font-size: 1rem;
+        opacity: 1;
+        outline: none;
+        background: transparent;
+    }
+
+    .button-HC {
+        background-color: #EDECE8;
+        color: black;
+        border: none;
+        padding: 0.5rem 0.9375rem;
+        border-radius: 0.9375rem;
+        margin-right: 0.625rem;
+        cursor: pointer;
+    }
+}
+
+.kolom-CS {
+    align-self: center;
+    background-color: white;
+    width: 75rem;
+    height: 17.625rem;
+    border-radius: 0.9375rem;
+    font-family: 'Poppins', sans-serif;
+    padding: 1.25rem;
+    padding-top: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3.125rem;
+    opacity: 0.9;
+
+    h2 {
+        font-size: 2.1875rem;
+        padding-left: 3.125rem;
+        font-weight: bolder;
+        text-shadow: 0.125rem 0.125rem 0.3125rem grey;
+    }
+
+    .list-cs {
+        display: flex;
+        justify-content: space-around;
+        margin-top: -0.9375rem;
+
+        .icon-cs {
+            width: 12.5rem;
+            border: 0.1875rem solid black;
+            border-radius: 0.625rem;
+            gap: 0.625rem;
+            display: flex;
+            cursor: pointer;
+            background-color: white;
+            align-items: center;
+            align-self: center;
+
+            p {
+                padding: 0.4375rem;
+                padding-top: 0;
+                padding-bottom: 0;
+            }
+        }
+    }
+}

@@ -1,0 +1,77 @@
+@import 'utils';
+
+.content-Contact {
+    padding: 15.625rem 9.375rem;
+    background-image: url("../gaya/aset/bg-ContactUs.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    gap: 15.625rem;
+}
+
+.kotak-Deskripsi-Contact {
+    text-align: justify;
+    max-width: 31.25rem;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+
+    h1 {
+        font-weight: bold;
+        font-size: 3.4375rem;
+    }
+
+    p {
+        font-weight: 500;
+        font-size: 1.5rem;
+    }
+}
+
+.kotak-Contact {
+    display: flex;
+    flex-direction: column;
+    width: 25.4375rem;
+    gap: 1.875rem;
+}
+
+.contact-contact {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+
+    img {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+
+    h6 {
+        font-family: 'Poppins', sans-serif;
+        font-size: 1.5625rem;
+        font-weight: bold;
+        margin: 0;
+    }
+}
+
+.kotak-kosong {
+    height: 2.5rem;
+    background-color: white;
+    border-radius: 0.625rem;
+    opacity: 45%;
+}
+
+.kotak-kosong-message {
+    height: 7.5rem;
+    background-color: white;
+    border-radius: 0.625rem;
+    opacity: 45%;
+}
+
+.button-Contact {
+    padding: 0.625rem;
+    border-radius: 1.25rem;
+    font-size: 1.25rem;
+    font-weight: bold;
+    background-color: #CCDDE8;
+    margin-left: 10.5rem;
+    cursor: pointer;
+}

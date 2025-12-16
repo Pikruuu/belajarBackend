@@ -1,0 +1,70 @@
+@import 'utils';
+
+.content-Login {
+  display: flex;
+  background-color: #CCDDE8;
+  padding: 15.625rem 9.375rem;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  justify-content: center;
+  gap: 4.5rem;
+}
+
+.image-Login {
+  border-radius: 20px;
+  height: 34rem;
+}
+
+.kotak-Login {
+  padding: 1rem;
+  border-radius: 20px;
+  width: 23rem;
+  height: 34rem;
+  background-color: #233B5F;
+}
+
+.title-Login {
+  margin-top: 8.125rem;
+  margin-bottom: 5rem;
+  margin-left: 1.9rem;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.input-Login {
+  height: 2rem;
+  background-color: white;
+  border-radius: 15px;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0 3.5rem;
+  margin-top: 1rem;
+}
+
+.tombol-Login {
+  padding: 0.25rem 2rem;
+  border-radius: 20px;
+  font-size: 1.25rem;
+  font-weight: bold;
+  background-color: #CCDDE8;
+  margin-left: 11.7rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+
+/* ===================================
+   MOBILE ≤ 480
+=================================== */
+
+@media (max-width: 480px) {
+  .content-Login {
+    padding-top: 200px;
+  }
+}
+
+/* ===================================
+   TABLET ≤ 1024px
+=================================== */
+
